@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./src/**/*.{js,jsx,ts,tsx}"],
+  presets: [require("nativewind/preset")], // Add this preset
+  theme: {
+    extend: {
+       colors: {
+        primary: {
+          50: '#E8F4FD',
+          100: '#D1E9FB',
+          200: '#A4D3F8',
+          300: '#76BDF4',
+          400: '#49A7F1',
+          500: '#1B91ED',
+          600: '#1674BE',
+          700: '#10578E',
+          800: '#0B3B5F',
+          900: '#051E2F',
+        },
+        secondary: {
+          50: '#F5F7FA',
+          100: '#EBEEF5',
+          200: '#D7DDEB',
+          300: '#C3CCE1',
+          400: '#AFBBD7',
+          500: '#9BAACE',
+          600: '#7C88A5',
+          700: '#5D667C',
+          800: '#3E4452',
+          900: '#1F2229',
+        },
+        error: {
+          50: '#FDEDED',
+          100: '#FBDBDB',
+          200: '#F7B7B7',
+          300: '#F39393',
+          400: '#EF6F6F',
+          500: '#EB4B4B',
+          600: '#BC3C3C',
+          700: '#8D2D2D',
+          800: '#5E1E1E',
+          900: '#2F0F0F',
+        },
+        success: {
+          50: '#E9F7EF',
+          100: '#D3F0DF',
+          200: '#A7E1BF',
+          300: '#7BD39F',
+          400: '#4FC47F',
+          500: '#23B55F',
+          600: '#1C914C',
+          700: '#156D39',
+          800: '#0E4826',
+          900: '#072413',
+        },
+        warning: {
+          50: '#FFF8E6',
+          100: '#FFF1CC',
+          200: '#FFE499',
+          300: '#FFD666',
+          400: '#FFC933',
+          500: '#FFBB00',
+          600: '#CC9600',
+          700: '#997000',
+          800: '#664B00',
+          900: '#332500',
+        },
+      },
+    },
+  },
+  plugins: [],
+}
+
